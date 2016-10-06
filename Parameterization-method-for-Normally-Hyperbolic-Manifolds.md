@@ -3,9 +3,9 @@ It is here implemented following the Newton-like method described in Chapter 5 o
 Taking advantage of grid formulation, the software is parallelized with OpenMP and makes use of all available processors.
 
 The advantage of this Newton method is that it allows to compouted
-- the parameterization of the manifol
+- the parameterization of the Normally Hyperbolic Manifold
 - its dinner dynamics
-- the normal bundle.
+- its normal bundle.
 
 The latter is a good approximation of the local stable and unstable manifolds and, when iterated, it provides good approximations of the global **stable and unstable manifolds**. The software iterates the normal bundle and computes proper re-sampling to guarantee that points along the leaves always reach a certain density. Points generating the manifolds are printed in files in a proper format to be used with matlab surf (see plot_manifolds.m). An example can be seen in <a href="http://people.compute.dtu.dk/algr/nhim_animation.html"> this animation </a>.
 
