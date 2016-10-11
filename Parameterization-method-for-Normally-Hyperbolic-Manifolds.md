@@ -1,3 +1,4 @@
+![](http://agranados.no-ip.org/public_files/movie5.git)
 This is a general purpose collection of tools aiming to compute Normally Hyperbolic Manfiold (NHIMs) by beams of the so-called Parameterization method developed by Cabré, de la Llave and Fontich (see <a href="http://www.sciencedirect.com/science/article/pii/S0022039604005170"> this paper </a>).
 It is here implemented following the Newton-like method described in Chapter 5 of the <a href="http://www.springer.com/gp/book/9783319296609"> book </a> by Haro, Canadell, Figueras, Luque and Mondelo.
 Taking advantage of grid formulation, the software is parallelized with OpenMP and makes use of all available processors.
