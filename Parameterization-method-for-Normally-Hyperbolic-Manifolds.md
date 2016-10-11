@@ -9,6 +9,8 @@ The advantage of this Newton method is that it allows to compouted
 
 The latter is a good approximation of the local stable and unstable manifolds and, when iterated, it provides good approximations of the global **stable and unstable manifolds**. The software iterates the normal bundle and computes proper re-sampling to guarantee that points along the leaves always reach a certain density. Points generating the manifolds are printed in files in a proper format to be used with matlab surf (see plot_manifolds.m). An example can be seen in <a href="http://people.compute.dtu.dk/algr/nhim_animation.html"> this animation </a>.
 
+<img src="http://agranados.no-ip.org/public_files/movie5.gif">
+
 The parameterizations and inner dynamics are given by as functions evaluated at grid points. We use GSL 2-dimensional libraries to interpolate them and the user can choose between linear and cubic splines.
 
 Initially, these tools were programmed to compute a NHIM in an energy harvesting system based on two coupled piezoelectric oscillators under a periodic forcing. There results can be found in <a href="http://arxiv.org/abs/1609.03215"> this paper</a>. Therefore, although the software is general, the current version has the following **limitations**:
